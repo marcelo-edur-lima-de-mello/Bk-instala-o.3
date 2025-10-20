@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="hero-eletrica">
+        <div class="hero-eletreica__logo">
+            <svg class="svg-logo" xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                class="bi bi-sun-fill" viewBox="0 0 16 16">
+                <path
+                    d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708" />
+            </svg>
+            <div class="logo-escrita">
+                <p class="logo-escrit__p1">Bk</p>
+                <p class="logo-escrit__p2">Energia sustentavel</p>
+            </div>
+        </div>
+        <nav class="hero-eletrica__nav">
+            <ul>
+                <li class="hero-eletrica__list"><a href="#">Home</a></li>
+                <li class="hero-eletrica__list"><a href="#">Sobre</a></li>
+                <li class="hero-eletrica__list"><a href="#">serviços</a></li>
+                <li class="hero-eletrica__list"><a href="#">Contatos</a></li>
+            </ul>
+        </nav>
+
+
+        <button onclick="animarMenu()" class="btn-mobile" id="bnt-script">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list"
+                viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                    d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+            </svg>
+        </button>
+
+
+        <div class="mobile-menu" id="menu-mobile">
+            <ul class="ul-mobile">
+                <li class="hero-eletrica__list"><a href="#">Home</a></li>
+                <li class="hero-eletrica__list"><a href="#">Sobre</a></li>
+                <li class="hero-eletrica__list"><a href="#">serviços</a></li>
+                <li class="hero-eletrica__list"><a href="#">Contatos</a></li>
+            </ul>
+        </div>
+    </header>
+    <main>
+        <section class="header-banner">
+            <h1 class="header-banner__h1">Sustentabilidade e Economia em Mariópolis/PR</h1>
+            <p class="header-banner__p">Seu Projeto de Energia Solar Começa Aqui</p>
+            <p class="header-banner_p2">Desde 2011 transformando energia com segurança e a parceria Intelbras</p>
+            <button class="btn-whats"><a href="#" target="_blank">Fale com um Especialísta no WhatsApp</a></button>
+        </section>
+        <section class="servicos">
+            <h2>Nossos Serviços</h2>
+            <p>Soluções completas em energia e climatização para sua casa ou empresa</p>
+            <article class="article-content">
+                <div class="article-content__logo">
+                    <div class="article-content__bol"></div>
+                    <img class="article-content__img" src="/img/sol.svg" alt="">
+                </div>
+                <div class="article-content__legenda">
+                    <h3 class="content-legenda__h3">Energia Solar</h3>
+                    <p>Instalação completa de sistemas fotovoltaicos. Reduza sua conta de luz em até 95% com energia
+                        limpa e renovável.
+                    </p>
+                </div>
+                <button class="btn-solicitacao"><a href="#" target="_blank">Solicitar serviço</a></button>
+            </article>
+
+            <article class="article-content">
+                <div class="article-content__logo">
+                    <div class="article-content__bol"></div>
+                    <img class="article-content__img" src="/img/eletrica.svg" alt="">
+                </div>
+                <div class="article-content__legenda">
+                    <h3 class="content-legenda__h3">Instalação Elétrica</h3>
+                    <p>Projetos elétricos residenciais e comerciais com segurança e qualidade. Manutenção preventiva e
+                        corretiva..
+                    </p>
+                </div>
+                <button class="btn-solicitacao"><a href="#" target="_blank">Solicitar serviço</a></button>
+            </article>
+
+            <article class="article-content">
+                <div class="article-content__logo">
+                    <div class="article-content__bol"></div>
+                    <img class="article-content__img" src="/img/ar.svg" alt="">
+                </div>
+                <div class="article-content__legenda">
+                    <h3 class="content-legenda__h3">Ar Condicionado</h3>
+                    <p>Revenda e instalação de sistemas de climatização. Conforto térmico para todos os ambientes.
+
+                        Solicitar Serviço
+                    </p>
+                </div>
+                <button class="btn-solicitacao"><a href="#" target="_blank">Solicitar serviço</a></button>
+            </article>
+        </section>
+
+        <section class="descricao">
+            <article class="article-descricao">
+                <div class="article-descricao__logo">
+                    <div class="bol"></div>
+                    <img class="logo-img" src="/img/medalha.svg" alt="">
+                </div>
+                <div class="article-descricao__descricao">
+                    <h3 class="descricao-h3">Parceiro Oficial</h3>
+                    <p class="descricao-p">Intelbras - Tecnologia de ponta em todos os projetos</p>
+                </div>
+            </article>
+
+            <article class="article-descricao">
+                <div class="article-descricao__logo">
+                    <div class="bol"></div>
+                    <img class="logo-img" src="/img/relogio.svg" alt="">
+                </div>
+                <div class="article-descricao__descricao">
+                    <h3 class="descricao-h3">14 Anos</h3>
+                    <p class="descricao-p">De experiência e qualidade desde 2011</p>
+                </div>
+            </article>
+
+            <article class="article-descricao">
+                <div class="article-descricao__logo">
+                    <div class="bol"></div>
+                    <img class="logo-img" src="/img/escudo.svg" alt="">
+                </div>
+                <div class="article-descricao__descricao">
+                    <h3 class="descricao-h3">Garantia Total</h3>
+                    <p class="descricao-p">Segurança e qualidade em todos os serviços</p>
+                </div>
+            </article>
+        </section>
+    </main>
+    <footer class="footer-descricao">
+        <div class="footer-btn">
+            <h2 class="footer-btn__h2">Pronto para Economizar com Energia Solar?</h2>
+            <p class="footer-btn__p">Faça um orçamento sem compromisso e descubra quanto você pode economizar</p>
+            <button class="footer-btn2"><a class="footer-link" href="#" target="_blank">Solicitar orçamento
+                    gratuito</a></button>
+        </div>
+        <div class="footer-descricao">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-sun-fill"
+                viewBox="0 0 16 16">
+                <path
+                    d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708" />
+            </svg>
+            <p class="footer-descricao__p">BK
+                Instalações Elétricas</p>
+        </div>
+    </footer>
+    <script src="/js/script.js"></script>
+</body>
+
+</html>
