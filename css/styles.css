@@ -1,0 +1,254 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box;
+}
+
+.hero-eletrica {
+  width: 100%;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.hero-eletrica .hero-eletreica__logo {
+  padding: 1em;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding-left: 1em;
+  gap: 0.5em;
+}
+.hero-eletrica .hero-eletreica__logo .svg-logo {
+  width: 3em;
+  height: 2em;
+}
+.hero-eletrica .hero-eletreica__logo .logo-escrita .logo-escrit__p1 {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 1.6em;
+  font-weight: 600;
+}
+.hero-eletrica .hero-eletrica__nav {
+  display: none;
+}
+.hero-eletrica .btn-mobile {
+  padding: 0.3em;
+  margin-right: 1em;
+  font-size: 1em;
+}
+.hero-eletrica .mobile-menu {
+  position: absolute;
+  top: 5em;
+  left: 0;
+  text-align: center;
+  width: 100%;
+  height: 30%;
+  background-color: black;
+  visibility: hidden;
+}
+.hero-eletrica .mobile-menu ul {
+  padding-top: 1em;
+}
+.hero-eletrica .mobile-menu ul li {
+  padding-bottom: 1em;
+}
+.hero-eletrica .mobile-menu ul a {
+  font-size: 1.2em;
+  text-decoration: none;
+  color: #fff;
+}
+
+.mobile-menu.abrir {
+  visibility: visible;
+}
+
+.header-banner {
+  height: 90vh;
+  background-image: linear-gradient(135deg, hsla(240, 70%, 25%, 0.95), hsla(345, 100%, 30%, 0.95)), url(../img/imgi_1_default.jpg);
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 1em;
+}
+.header-banner .header-banner__h1 {
+  font-size: 2.6em;
+  text-align: center;
+  margin-bottom: 0.5em;
+  color: #fff;
+}
+.header-banner .header-banner__p {
+  font-size: 1.2em;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 0.7em;
+}
+.header-banner .header-banner_p2 {
+  font-size: 1.2em;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 2em;
+}
+.header-banner .btn-whats {
+  padding: 2em;
+  background-color: #990026;
+  border: none;
+  border-radius: 1em;
+  box-shadow: 1px 1px 1px 0.1px;
+}
+.header-banner .btn-whats a {
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.4em;
+  font-weight: 500;
+}
+
+.servicos {
+  height: 100%;
+  padding: 1em;
+  padding-bottom: 5em;
+}
+.servicos h2 {
+  font-size: 2em;
+  text-align: center;
+  margin-top: 2.5em;
+}
+.servicos p {
+  margin-top: 1em;
+  text-align: center;
+  color: #636262;
+}
+
+.article-content {
+  margin-top: 3em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  border: 1px solid #f4e8e8;
+  padding: 1em;
+}
+
+.article-content__logo {
+  position: relative;
+  margin-bottom: 1.5em;
+  margin-top: 1em;
+}
+.article-content__logo .article-content__bol {
+  border: 1px solid #FCE8ED;
+  padding: 1.5em;
+  border-radius: 100px;
+  background-color: #FCE8ED;
+  position: absolute;
+  left: 0;
+  top: -8px;
+  left: -9px;
+}
+.article-content__logo .article-content__img {
+  z-index: 2;
+  position: relative;
+}
+
+.btn-solicitacao {
+  margin-top: 3em;
+  border: none;
+}
+.btn-solicitacao a {
+  display: inline-block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30em;
+  height: 3em;
+  border: 1px solid #f4e8e8;
+  border-radius: 0.3em;
+  background-color: #fff;
+  text-decoration: none;
+  font-size: 1em;
+  font-weight: 600;
+  color: black;
+}
+.btn-solicitacao a:hover {
+  background-color: #800020;
+  color: #fff;
+}
+
+.descricao {
+  height: 100%;
+  background-color: #FCE8ED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding-bottom: 4em;
+}
+.descricao .article-descricao {
+  margin-top: 5em;
+}
+.descricao .article-descricao .article-descricao__logo {
+  margin-bottom: 2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.descricao .article-descricao .article-descricao__logo .bol {
+  border: 1px solid #EFD0D8;
+  background-color: #EFD0D8;
+  padding: 2em;
+  border-radius: 100%;
+  position: absolute;
+}
+.descricao .article-descricao .article-descricao__logo .logo-img {
+  z-index: 3;
+}
+.descricao .article-descricao .article-descricao__descricao {
+  text-align: center;
+}
+.descricao .article-descricao .article-descricao__descricao .descricao-h3 {
+  color: #800020;
+  font-weight: 600;
+  font-size: 1.5em;
+}
+.descricao .article-descricao .article-descricao__descricao .descricao-p {
+  color: #636262;
+  margin-top: 1em;
+}
+
+.footer-descricao {
+  height: 100vh;
+  background-color: #000080;
+}
+.footer-descricao .footer-btn {
+  padding: 4em 1em;
+  text-align: center;
+  color: #fff;
+}
+.footer-descricao .footer-btn__h2 {
+  font-size: 2em;
+  margin-bottom: 0.5em;
+}
+.footer-descricao .footer-btn__p {
+  font-size: 1.5em;
+  margin-bottom: 1em;
+}
+.footer-descricao .footer-btn2 {
+  width: 25em;
+  height: 5em;
+  background-color: #800020;
+  border: none;
+  border-radius: 0.5em;
+}
+.footer-descricao .footer-btn2 .footer-link {
+  text-decoration: none;
+  font-size: 1.5em;
+  color: #fff;
+}
+
+/*# sourceMappingURL=styles.css.map */
